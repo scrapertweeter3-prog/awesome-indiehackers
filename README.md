@@ -25,6 +25,8 @@ An indie hacker is an independent creator who builds projects and makes money in
 - [Stacking The Bricks](https://stackingthebricks.com/)
 - [Tiny Little Businesses](https://tinylittlebusinesses.com/)
 - [The Bootstrapped Founder](https://thebootstrappedfounder.com/)
+- [ExtraHustles](https://www.extrahustles.com/)
+- [PastAGI](https://pastagi.com/)
 
 ## 📖 Books
 
