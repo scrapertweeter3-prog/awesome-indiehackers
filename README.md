@@ -25,6 +25,7 @@ An indie hacker is an independent creator who builds projects and makes money in
 - [Pieter Levels](https://levels.io/blog)
 - [Michael Lynch](https://mtlynch.io)
 - [Marketing Examples](https://marketingexamples.com)
+- [ExtraHustles](https://extrahustles.com)
 - [The Bootstrapped Founder](https://thebootstrappedfounder.com)
 
 <details>
